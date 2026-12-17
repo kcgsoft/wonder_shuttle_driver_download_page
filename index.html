@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#f5f7f3">
+  <title>원더셔틀 기사앱 설치</title>
+  <link rel="icon" href="driver-logo.png">
+  <link rel="stylesheet" href="install.css">
+  <script defer src="install.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="driver-logo.png" width="44" height="28" alt="">
+      원더셔틀
+      <span>안드로이드 전용</span>
+    </header>
+    <section aria-labelledby="title">
+      <div class="scene">
+        <h1 id="title">기사앱 설치</h1>
+        <div id="version"></div>
+        <svg viewBox="0 0 460 126" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 57C77 42 110 111 195 72S331 71 460 5V126H0" fill="#d8e9ac"/>
+          <circle cx="391" cy="22" r="19" fill="#ffdb79"/>
+          <path d="M0 84Q79 63 171 86T302 72Q355 37 460 49V126H0" fill="#b6d676"/>
+          <path d="M0 104H460V126H0" fill="#68796e"/>
+          <path d="M0 117H460" stroke="#f4f6ec" stroke-dasharray="22 16" stroke-width="2"/>
+          <g fill="#4f814c">
+            <rect x="38" y="68" width="16" height="30" rx="8"/>
+            <rect x="59" y="44" width="25" height="52" rx="13"/>
+            <rect x="179" y="63" width="20" height="35" rx="10"/>
+            <rect x="420" y="51" width="23" height="45" rx="12"/>
+          </g>
+          <path d="M46 104V85M71 104V68M189 104V80M432 104V78" stroke="#325e49" stroke-width="3"/>
+          <path d="M128 104V49" stroke="#42564c" stroke-width="4"/>
+          <circle cx="128" cy="49" r="14" fill="white" stroke="#426936" stroke-width="3"/>
+          <g transform="translate(122 42)" fill="#446838">
+            <rect width="12" height="12" rx="3"/>
+            <rect x="2" y="2" width="8" height="5" rx="1" fill="#fff"/>
+            <path d="M2 10v4M10 10v4" stroke="#446838" stroke-width="2"/>
+          </g>
+          <g transform="translate(222 33)">
+            <rect x="13" y="-4" width="70" height="9" rx="4" fill="#a2b49f"/>
+            <path d="M0 10Q0 0 10 0H154Q165 0 168 10L176 38V63Q176 69 168 69H6Q0 69 0 63Z" fill="white"/>
+            <path d="M0 48H176V62Q176 69 168 69H6Q0 69 0 63Z" fill="#3d7439"/>
+            <path d="M0 43H176V48H0Z" fill="#98be35"/>
+            <path d="M10 16Q10 9 17 9H100V37H10ZM106 9H129V37H106ZM135 9H158L166 37H135Z" fill="#213e3e"/>
+            <path d="M35 9V37M69 9V37" stroke="#fff" stroke-width="4"/>
+            <rect x="135" y="42" width="21" height="23" rx="2" fill="#2f4e47"/>
+            <rect x="164" y="51" width="12" height="6" rx="2" fill="#ffe798"/>
+            <rect x="0" y="51" width="8" height="6" rx="2" fill="#ff997a"/>
+            <path d="M175 31h6v11" stroke="#29453f" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <g stroke="#253e38" fill="#ccd8d2" stroke-width="7">
+              <circle cx="32" cy="67" r="9"/><circle cx="117" cy="67" r="9"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="content">
+        <noscript>Chrome에서 자바스크립트를 켜고 설치 링크를 다시 열어 주세요.</noscript>
+        <button id="download" disabled hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-6-6 6 6 6-6M4 16v4h16v-4"/>
+          </svg>
+          <span id="action">기사앱 다운로드</span>
+        </button>
+        <p id="message" role="status" aria-live="polite"></p>
+        <a href="guide.html">
+          <span>사진으로 설치 방법 보기</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+    <footer>안전을 위해 운행을 시작하기 전에 설치해 주세요.</footer>
+  </main>
+</body>
+</html>

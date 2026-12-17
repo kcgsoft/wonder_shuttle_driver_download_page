@@ -1,0 +1,27 @@
+:root { color-scheme:light; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; color:#202820; background:#f5f7f3; }
+* { box-sizing:border-box; }
+body { margin:0; word-break:keep-all; overflow-wrap:anywhere; line-height:1.55; letter-spacing:-.035em; }
+main { max-width:508px; margin:0 auto; padding:clamp(22px,8vh,92px) 18px 32px; }
+header { display:flex; align-items:center; gap:10px; font-size:21px; font-weight:750; margin:0 4px 19px; }
+header span { margin-left:auto; color:#596758; font-size:14px; font-weight:500; }
+section { border:1px solid #dae3d6; border-radius:26px; background:#fff; overflow:hidden; box-shadow:0 10px 40px #2447200a; }
+.scene { background:linear-gradient(170deg,#edf5d8,#f3f9ec 52%,#f7f9ec); text-align:center; padding-top:26px; }
+.scene svg { display:block; width:100%; margin-top:-4px; }
+h1 { margin:0; font-size:clamp(30px,7vw,36px); line-height:1.35; letter-spacing:-.055em; }
+#version { margin-top:4px; color:#4b6238; font-size:16px; font-weight:600; }
+.content { padding:clamp(18px,5vw,26px); }
+button, a { display:flex; align-items:center; justify-content:center; gap:9px; width:100%; min-height:56px; padding:12px 6px; border:0; border-radius:14px; background:#487423; color:#fff; font:inherit; font-size:20px; font-weight:700; letter-spacing:inherit; cursor:pointer; text-decoration:none; }
+button[hidden] { display:none; }
+button svg, a svg { width:24px; flex-shrink:0; }
+button:disabled { background:#57744a; cursor:wait; }
+button:disabled svg { display:none; }
+button:enabled:hover { background:#365d19; }
+a { background:#f2f6ee; color:#36581b; font-size:18px; }
+a:hover { background:#e7efde; }
+a:focus-visible, button:focus-visible { outline:3px solid #245fc2; outline-offset:3px; }
+#message { color:#435042; font-size:17px; margin:16px 0 21px; text-align:center; white-space:pre-line; }
+#message.error { color:#912f1a; }
+button[hidden] + #message { margin-top:0; }
+footer { text-align:center; margin:18px 0 0; color:#545f56; font-size:14px; }
+@media(max-width:520px) { main { padding-top:24px; } }
+@media(max-width:350px) { main { padding:14px 10px; } header { font-size:18px; } .content { padding:16px; } }

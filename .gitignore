@@ -1,0 +1,8 @@
+*.apk
+*.jks
+*.keystore
+*.pem
+*.key
+*.txt
+*.env
+.DS_Store
