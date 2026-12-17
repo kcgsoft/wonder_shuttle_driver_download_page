@@ -47,7 +47,7 @@ async function readFile(path, format, timeout) {
 }
 
 async function getRelease() {
-  const release = await readFile('version.json', 'json', 15000);
+  const release = await readFile('version.json?t=' + Date.now(), 'json', 15000);
   const {versionCode, versionName, sha256, file} = release;
   if (!Number.isSafeInteger(versionCode) || versionCode <= 0 ||
       typeof versionName !== 'string' || !versionName || versionName.length > 48 ||
